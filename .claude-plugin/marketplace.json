@@ -1,0 +1,15 @@
+{
+  "name": "content-agents",
+  "owner": {
+    "name": "Fakhrul Islam",
+    "url": "https://github.com/fakrulislam0085"
+  },
+  "plugins": [
+    {
+      "name": "content-agents",
+      "source": "./",
+      "description": "8 agents that help one person make content. None of them posts for you."
+    }
+  ],
+  "description": "Install the content agents straight from their own repo."
+}

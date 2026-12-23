@@ -1,0 +1,7 @@
+{
+  "name": "content-agents",
+  "description": "8 agents that help one person make content: find ideas, plan, pick effects, edit, color grade, check, read the numbers and audit the setup. None of them posts for you.",
+  "version": "1.0.0",
+  "author": { "name": "Fakhrul Islam", "url": "https://www.instagram.com/fakhrul.builds" },
+  "license": "MIT"
+}
